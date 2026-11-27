@@ -27,8 +27,8 @@ SELECT
     COUNT(*) - COUNT(DISTINCT id_categoria) AS diferenca_duplicatas
 FROM `capstone_fraude_SQL.dim_categorias`;
 
-Linha	total_registros	chaves_distintas	chaves_nulas	diferenca_duplicatas
-1	8374	        8374	                 0	        0	
+Linha	 total_registros	  chaves_distintas	  chaves_nulas	  diferenca_duplicatas
+1	     8374	              8374	              0	             0	
 ------------------------------------------------------------------------
 SELECT 
     COUNT(*) AS total_registros,
@@ -37,8 +37,8 @@ SELECT
     COUNT(*) - COUNT(DISTINCT sigla_pais) AS diferenca_duplicatas
 FROM `capstone_fraude_SQL.dim_paises`;
 
-Linha	total_registros	chaves_distintas	chaves_nulas	diferenca_duplicatas
-1	57	        57	                0	        0	
+Linha	  total_registros	  chaves_distintas	   chaves_nulas	  diferenca_duplicatas
+1	       57	               57	                0	              0	
 ---------------------------------------------------------------------
 SELECT 
     COUNT(*) AS total_registros,
@@ -47,8 +47,8 @@ SELECT
     COUNT(*) - COUNT(DISTINCT id_transacao) AS diferenca_duplicatas
 FROM `capstone_fraude_SQL.score_modelo`;
 
-Linha	total_registros	chaves_distintas	chaves_nulas	diferenca_duplicatas
-1	150200	        150200	                0	        0	
+Linha	total_registros	  chaves_distintas	  chaves_nulas	  diferenca_duplicatas
+1	     150200	             150200	              0	          0	
 
 --------------------------------------------------------------------------
 SELECT 
@@ -58,8 +58,8 @@ SELECT
     COUNT(*) - COUNT(DISTINCT id_transacao) AS diferenca_duplicatas
 FROM `capstone_fraude_SQL.scores_comportamentais`;
 
-Linha	total_registros	chaves_distintas	chaves_nulas	diferenca_duplicatas
-1	150200	        150200	                0	         0 	
+Linha	total_registros	  chaves_distintas	      chaves_nulas	   diferenca_duplicatas
+1	     150200	          150200	                0	               0 	
 ----------------------------------------------------------------------------------
 SELECT 
     COUNT(*) AS total_registros,
@@ -68,8 +68,8 @@ SELECT
     COUNT(*) - COUNT(DISTINCT id_transacao) AS diferenca_duplicatas
 FROM `capstone_fraude_SQL.scores_financeiros`;
 
-Linha	total_registros	chaves_distintas	chaves_nulas	diferenca_duplicatas
-1	150200	        150200	                0	        0	
+Linha	  total_registros	  chaves_distintas	       chaves_nulas	  diferenca_duplicatas
+1	       150200	           150200	                0	               0	
 --------------------------------------------------------------------------------------
 SELECT 
     COUNT(*) AS total_registros,
@@ -78,8 +78,8 @@ SELECT
     COUNT(*) - COUNT(DISTINCT id_transacao) AS diferenca_duplicatas
 FROM `capstone_fraude_SQL.transacoes`;
 
-Linha	total_registros	chaves_distintas	chaves_nulas	diferenca_duplicatas
-1	150200	        150200	                0	        0
+Linha	total_registros	   chaves_distintas	      chaves_nulas	   diferenca_duplicatas
+1	     150200	            150200	                0	              0
 
 /*====================================================================
 Resultado da analise acima: tudo certo, granularidade de 1 confirmada em todas nossas 
@@ -104,8 +104,8 @@ Durante a mesma análise de reconhecimento, encontrada uma coluna chamada "is_te
   ) AS total_testes,
 FROM `capstone_fraude_SQL.transacoes`; 
 
-Linha	total_registros	    total_testes
-1	150200	            200	
+Linha	  total_registros	    total_testes
+1	       150200	            200	
 
 
 /* ========================================================================
